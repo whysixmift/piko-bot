@@ -2,6 +2,10 @@
 
 Complete **50 × 50 mm 2-layer KiCad 10 PCB** and **3D-printable enclosure model** for **Piko Bot**, a dual-ESP32-C3 smart desk companion robot.
 
+![Piko Bot 3D CAD Assembly](docs/piko_cad.png)
+
+![Piko Bot 50x50mm KiCad PCB 3D Render](docs/pcb_3d_top.png)
+
 ---
 
 ## Repository Structure
