@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "piko_bot")(type "KiCad")(uri "${KIPRJMOD}/piko_bot.kicad_sym")(options "")(descr "Local symbols"))
+)
